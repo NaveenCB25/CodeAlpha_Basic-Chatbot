@@ -1,0 +1,32 @@
+[2026-06-20 14:30:23] System: Chatbot initialized.
+[2026-06-20 14:30:23] Chatbot: Hello! Nice to meet you, Naveena!
+[2026-06-20 14:30:23] Naveena: hello
+[2026-06-20 14:30:23] Chatbot: Hey there, Naveena! Glad to chat with you.
+[2026-06-20 14:30:23] Naveena: how are you
+[2026-06-20 14:30:23] Chatbot: I'm fine, thanks for asking!
+[2026-06-20 14:30:23] Naveena: what is your name
+[2026-06-20 14:30:23] Chatbot: I'm a simple Python chatbot.
+[2026-06-20 14:30:23] Naveena: time
+[2026-06-20 14:30:23] Chatbot: The current system time is 02:30 PM.
+[2026-06-20 14:30:23] Naveena: calculate 12 * 5
+[2026-06-20 14:30:23] Chatbot: 12 * 5 is 60.
+[2026-06-20 14:30:23] Naveena: help
+[2026-06-20 14:30:23] Chatbot: I can perform the following actions:
+  - Greet you back (say 'hello' or 'hey')
+  - Answer how I am doing ('how are you')
+  - Tell you my name ('what is your name')
+  - Show the system time/date (ask 'what time is it?' or 'what is the date?')
+  - Solve simple arithmetic expressions (e.g. 'calculate 15 * 6' or '45 + 5')
+  - Exit the conversation (say 'bye')
+[2026-06-20 14:30:23] Naveena: bye
+[2026-06-20 14:30:23] Chatbot: Bye Naveena! Talk to you later!
+[2026-06-20 14:33:58] System: Chatbot initialized.
+[2026-06-20 14:33:58] Chatbot: Hello! Nice to meet you, naveen!
+[2026-06-20 14:34:04] naveen: hi
+[2026-06-20 14:34:04] Chatbot: Hello naveen! What can I do for you today?
+[2026-06-20 14:34:22] naveen: today exam
+[2026-06-20 14:34:22] Chatbot: Sorry, I don't understand that.
+[2026-06-20 14:34:31] naveen: hello
+[2026-06-20 14:34:31] Chatbot: Hello naveen! What can I do for you today?
+[2026-06-20 14:34:53] naveen: ok bye
+[2026-06-20 14:34:53] Chatbot: Bye naveen! Talk to you later!
